@@ -1,75 +1,175 @@
-import { Image } from 'expo-image';
-import { Platform, StyleSheet } from 'react-native';
+import { Image } from "expo-image";
+import { StyleSheet, TouchableOpacity } from "react-native";
 
-import { HelloWave } from '@/components/HelloWave';
-import ParallaxScrollView from '@/components/ParallaxScrollView';
-import { ThemedText } from '@/components/ThemedText';
-import { ThemedView } from '@/components/ThemedView';
+import { ThemedText } from "@/components/ThemedText";
+import { ThemedView } from "@/components/ThemedView";
+import { SafeAreaView, SafeAreaProvider } from "react-native-safe-area-context";
+import { IconSymbol } from "@/components/ui/IconSymbol";
+import { ServiceCard } from "@/components/ui/ServiceCard";
+import { useNavigation } from "@react-navigation/native";
 
 export function Home() {
+  const navigation = useNavigation();
+
   return (
-    <ParallaxScrollView
-      headerBackgroundColor={{ light: '#A1CEDC', dark: '#1D3D47' }}
-      headerImage={
-        <Image
-          source={require('@/assets/images/partial-react-logo.png')}
-          style={styles.reactLogo}
-        />
-      }>
-      <ThemedView style={styles.titleContainer}>
-        <ThemedText type="title">Welcome!</ThemedText>
-        <HelloWave />
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 1: Try it</ThemedText>
-        <ThemedText>
-          Edit <ThemedText type="defaultSemiBold">src/navigation/screens/Home.tsx</ThemedText> to
-          see changes. Press{' '}
-          <ThemedText type="defaultSemiBold">
-            {Platform.select({
-              ios: 'cmd + d',
-              android: 'cmd + m',
-              web: 'F12',
-            })}
-          </ThemedText>{' '}
-          to open developer tools.
-        </ThemedText>
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 2: Explore</ThemedText>
-        <ThemedText>
-          {`Tap the Explore tab to learn more about what's included in this starter app.`}
-        </ThemedText>
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 3: Get a fresh start</ThemedText>
-        <ThemedText>
-          {`When you're ready, run `}
-          <ThemedText type="defaultSemiBold">npm run reset-project</ThemedText> to get a fresh{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> directory. This will move the current{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> to{' '}
-          <ThemedText type="defaultSemiBold">app-example</ThemedText>.
-        </ThemedText>
-      </ThemedView>
-    </ParallaxScrollView>
+    <SafeAreaProvider>
+      <SafeAreaView style={styles.container}>
+        <ThemedView style={styles.header}>
+          <ThemedView style={styles.logoContainer}>
+            <Image
+              source={require("@/assets/images/stethoscope.png")}
+              style={styles.image}
+              contentFit="contain"
+              transition={300}
+            />
+          </ThemedView>
+
+          <ThemedView style={styles.textContainer}>
+            <ThemedText style={styles.brandText}>Pocket</ThemedText>
+            <ThemedText style={styles.brandTextAccent}>Medic</ThemedText>
+          </ThemedView>
+        </ThemedView>
+
+        <TouchableOpacity style={styles.emergencyButton} activeOpacity={0.8}>
+          <IconSymbol size={24} name="phone.fill" color="#FFFFFF" />
+          <ThemedText style={styles.emergencyButtonText}>
+            Emergency Call
+          </ThemedText>
+        </TouchableOpacity>
+
+        <ThemedView style={styles.servicesContainer}>
+          <ThemedText style={styles.sectionTitle}>Services</ThemedText>
+
+          <ThemedView style={styles.grid}>
+            <ServiceCard
+              title="Symptoms Checker"
+              imageSource={require("@/assets/images/stethoscope.png")}
+              iconColor="#0B5D1E"
+              backgroundColor="#F0FDF4"
+              onPress={() => console.log("Find a Doctor pressed")}
+            />
+            <ServiceCard
+              title="Medicine Guide"
+              imageSource={require("@/assets/images/medicine.png")}
+              iconColor="#3B82F6"
+              backgroundColor="#EFF6FF"
+              onPress={() => console.log("Book Appointment pressed")}
+            />
+            <ServiceCard
+              title="First Aid"
+              imageSource={require("@/assets/images/first-aid.png")}
+              iconColor="#F59E0B"
+              backgroundColor="#FEF3C7"
+              onPress={() => navigation.navigate("FirstAid")}
+            />
+            <ServiceCard
+              title="Vital Tracker"
+              imageSource={require("@/assets/images/vital.png")}
+              iconColor="#8B5CF6"
+              backgroundColor="#F5F3FF"
+              onPress={() => console.log("Prescriptions pressed")}
+            />
+          </ThemedView>
+        </ThemedView>
+      </SafeAreaView>
+    </SafeAreaProvider>
   );
 }
 
 const styles = StyleSheet.create({
-  titleContainer: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
+  container: {
+    flex: 1,
+    paddingHorizontal: 24,
+    paddingTop: 16,
   },
-  stepContainer: {
-    gap: 8,
+  header: {
+    flexDirection: "row",
+    alignItems: "center",
+    marginBottom: 48,
+  },
+  logoContainer: {
+    width: 80,
+    height: 80,
+    justifyContent: "center",
+    alignItems: "center",
+    marginRight: 16,
+  },
+  image: {
+    width: 80,
+    height: 80,
+  },
+  textContainer: {
+    flex: 1,
+  },
+  brandText: {
+    fontSize: 40,
+    fontWeight: "500",
+    letterSpacing: -0.5,
+    lineHeight: 36,
+    color: "#0B5D1E",
+  },
+  brandTextAccent: {
+    fontSize: 40,
+    fontWeight: "500",
+    letterSpacing: -0.5,
+    lineHeight: 36,
+    color: "#0B5D1E",
+  },
+  tagline: {
+    fontSize: 14,
+    opacity: 0.6,
+    marginTop: 4,
+    fontWeight: "400",
+  },
+  content: {
+    marginTop: 8,
+  },
+  welcomeText: {
+    fontSize: 24,
+    fontWeight: "600",
     marginBottom: 8,
   },
-  reactLogo: {
-    height: 178,
-    width: 290,
-    bottom: 0,
-    left: 0,
-    position: 'absolute',
+  descriptionText: {
+    fontSize: 16,
+    opacity: 0.7,
+    lineHeight: 24,
+  },
+  emergencyButton: {
+    backgroundColor: "#EF4444",
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    paddingVertical: 18,
+    borderRadius: 16,
+    shadowColor: "#EF4444",
+    shadowOffset: {
+      width: 0,
+      height: 4,
+    },
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
+    elevation: 8,
+  },
+  emergencyButtonText: {
+    color: "#FFFFFF",
+    fontSize: 18,
+    fontWeight: "700",
+    marginLeft: 12,
+  },
+
+  servicesContainer: {
+    marginTop: 32,
+  },
+  sectionTitle: {
+    fontSize: 20,
+    fontWeight: "600",
+    marginBottom: 16,
+    color: "#111827",
+  },
+  grid: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    marginHorizontal: -6,
+    justifyContent: "space-between", // Add this
   },
 });

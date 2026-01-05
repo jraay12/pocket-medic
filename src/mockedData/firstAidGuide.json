@@ -1,0 +1,274 @@
+{
+  "firstAidItems": [
+    {
+      "id": "bandage",
+      "name": "Bandage",
+      "image": "@/assets/images/bandage.png",
+      "description": "Used to secure dressings, support injuries, or apply pressure to wounds",
+      "types": ["Elastic bandage", "Adhesive bandage", "Compression bandage"],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Clean the wound",
+          "description": "Wash your hands thoroughly and clean the wound with clean water or saline solution"
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply dressing if needed",
+          "description": "Place a sterile gauze pad over the wound if it's bleeding or open"
+        },
+        {
+          "stepNumber": 3,
+          "title": "Start wrapping",
+          "description": "Begin wrapping the bandage below the injury, moving upward in a spiral motion"
+        },
+        {
+          "stepNumber": 4,
+          "title": "Overlap each layer",
+          "description": "Overlap each layer by about half the width of the bandage for even coverage"
+        },
+        {
+          "stepNumber": 5,
+          "title": "Secure the end",
+          "description": "Use clips, tape, or tuck the end of the bandage to secure it in place"
+        },
+        {
+          "stepNumber": 6,
+          "title": "Check circulation",
+          "description": "Ensure the bandage isn't too tight by checking if fingers or toes remain warm and pink"
+        }
+      ],
+      "warnings": [
+        "Don't wrap too tightly as it can cut off circulation",
+        "Replace bandage if it becomes wet or dirty",
+        "Seek medical attention if swelling, numbness, or discoloration occurs"
+      ]
+    },
+    {
+      "id": "gauze-pads",
+      "name": "Gauze Pads",
+      "image": "@/assets/images/gauze-pad.png",
+      "description": "Sterile pads used to cover wounds, absorb blood, and protect injured areas",
+      "types": ["Non-adherent gauze", "Sterile gauze pads", "Petroleum gauze"],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Wash your hands",
+          "description": "Clean your hands thoroughly with soap and water or use hand sanitizer"
+        },
+        {
+          "stepNumber": 2,
+          "title": "Open sterile packaging",
+          "description": "Carefully open the gauze pad package without touching the pad itself"
+        },
+        {
+          "stepNumber": 3,
+          "title": "Clean the wound",
+          "description": "Gently clean the wound with water or saline solution and pat dry"
+        },
+        {
+          "stepNumber": 4,
+          "title": "Place gauze over wound",
+          "description": "Position the sterile gauze pad directly over the wound, covering it completely"
+        },
+        {
+          "stepNumber": 5,
+          "title": "Apply pressure if bleeding",
+          "description": "If wound is bleeding, apply gentle but firm pressure for several minutes"
+        },
+        {
+          "stepNumber": 6,
+          "title": "Secure with tape or bandage",
+          "description": "Use medical tape or a bandage to hold the gauze pad in place"
+        },
+        {
+          "stepNumber": 7,
+          "title": "Change regularly",
+          "description": "Replace the gauze pad at least once daily or when it becomes soaked or dirty"
+        }
+      ],
+      "warnings": [
+        "Never reuse gauze pads",
+        "Don't remove gauze if it's stuck to the wound - moisten it first",
+        "Watch for signs of infection like redness, warmth, or pus"
+      ]
+    },
+    {
+      "id": "thermometer",
+      "name": "Thermometer",
+      "image": "@/assets/images/thermometer.png",
+      "description": "Device used to measure body temperature to detect fever or hypothermia",
+      "types": ["Digital thermometer", "Infrared forehead thermometer", "Ear thermometer"],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Clean the thermometer",
+          "description": "Wipe the tip with rubbing alcohol or wash with soap and cool water, then dry"
+        },
+        {
+          "stepNumber": 2,
+          "title": "Turn on the device",
+          "description": "Press the power button and wait for the ready signal (usually a beep)"
+        },
+        {
+          "stepNumber": 3,
+          "title": "Position correctly",
+          "description": "For oral: Place under tongue. For forehead: Hold 1-2 inches from forehead. For ear: Insert gently into ear canal"
+        },
+        {
+          "stepNumber": 4,
+          "title": "Wait for reading",
+          "description": "Keep thermometer in place until it beeps or signals completion (usually 10-60 seconds)"
+        },
+        {
+          "stepNumber": 5,
+          "title": "Read the temperature",
+          "description": "Check the digital display for the temperature reading"
+        },
+        {
+          "stepNumber": 6,
+          "title": "Clean after use",
+          "description": "Wipe the thermometer with alcohol or wash with soap and water before storing"
+        }
+      ],
+      "normalRanges": {
+        "oral": "97.6°F - 99.6°F (36.4°C - 37.6°C)",
+        "forehead": "96.4°F - 100.4°F (35.8°C - 38°C)",
+        "ear": "96.4°F - 100.4°F (35.8°C - 38°C)"
+      },
+      "warnings": [
+        "Wait 15 minutes after eating or drinking before taking oral temperature",
+        "Don't use oral thermometer if person has had mouth surgery",
+        "Fever above 103°F (39.4°C) in adults or 100.4°F (38°C) in infants requires medical attention"
+      ]
+    },
+    {
+      "id": "bp-automatic",
+      "name": "Blood Pressure Monitor (Automatic)",
+      "image": "@/assets/images/blood-pressure.png",
+      "description": "Electronic device that automatically measures blood pressure using an inflatable cuff",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rest before measuring",
+          "description": "Sit quietly for 5 minutes before taking a reading. Avoid caffeine, exercise, or smoking for 30 minutes prior"
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sit properly",
+          "description": "Sit in a chair with back supported, feet flat on floor, and arm supported at heart level"
+        },
+        {
+          "stepNumber": 3,
+          "title": "Position the cuff",
+          "description": "Wrap the cuff around bare upper arm, 1 inch above elbow crease. The tube should be centered over the artery"
+        },
+        {
+          "stepNumber": 4,
+          "title": "Secure the cuff",
+          "description": "Fasten the cuff snugly but not too tight. You should be able to fit one finger under it"
+        },
+        {
+          "stepNumber": 5,
+          "title": "Press start button",
+          "description": "Turn on the device and press the start button. Remain still and quiet during measurement"
+        },
+        {
+          "stepNumber": 6,
+          "title": "Wait for reading",
+          "description": "The cuff will automatically inflate and deflate. Wait until the reading appears on screen"
+        },
+        {
+          "stepNumber": 7,
+          "title": "Record results",
+          "description": "Note the systolic (top number) and diastolic (bottom number) readings along with pulse rate"
+        },
+        {
+          "stepNumber": 8,
+          "title": "Take multiple readings",
+          "description": "Wait 1-2 minutes and take 2-3 readings, then calculate the average"
+        }
+      ],
+      "normalRanges": {
+        "systolic": "Less than 120 mmHg",
+        "diastolic": "Less than 80 mmHg",
+        "elevated": "120-129 / less than 80",
+        "highStage1": "130-139 / 80-89",
+        "highStage2": "140+ / 90+"
+      },
+      "warnings": [
+        "Don't talk or move during measurement",
+        "Use same arm each time for consistency",
+        "Seek immediate medical help if reading is 180/120 or higher"
+      ]
+    },
+    {
+      "id": "bp-manual",
+      "name": "Blood Pressure Monitor (Manual)",
+      "image": "@/assets/images/blood-pressure.png",
+      "description": "Traditional sphygmomanometer with stethoscope used to manually measure blood pressure",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Prepare the patient",
+          "description": "Have patient rest for 5 minutes, sitting with back supported and arm at heart level"
+        },
+        {
+          "stepNumber": 2,
+          "title": "Position the cuff",
+          "description": "Wrap cuff around bare upper arm, 1 inch above elbow. Center the bladder over the brachial artery"
+        },
+        {
+          "stepNumber": 3,
+          "title": "Secure the cuff",
+          "description": "Fasten the cuff snugly. Ensure it's tight enough but you can fit one finger underneath"
+        },
+        {
+          "stepNumber": 4,
+          "title": "Place stethoscope",
+          "description": "Put stethoscope earpieces in your ears. Place the diaphragm over the brachial artery at the elbow crease"
+        },
+        {
+          "stepNumber": 5,
+          "title": "Close valve and inflate",
+          "description": "Close the air valve by turning it clockwise. Pump the bulb rapidly to inflate the cuff to 180 mmHg (or 30 mmHg above expected systolic)"
+        },
+        {
+          "stepNumber": 6,
+          "title": "Release air slowly",
+          "description": "Open the valve slightly to deflate at 2-3 mmHg per second while watching the gauge"
+        },
+        {
+          "stepNumber": 7,
+          "title": "Listen for systolic",
+          "description": "Note the reading when you first hear tapping sounds (Korotkoff sounds). This is systolic pressure"
+        },
+        {
+          "stepNumber": 8,
+          "title": "Listen for diastolic",
+          "description": "Continue deflating and note when sounds disappear completely. This is diastolic pressure"
+        },
+        {
+          "stepNumber": 9,
+          "title": "Release remaining air",
+          "description": "Open valve completely to release all air from the cuff"
+        },
+        {
+          "stepNumber": 10,
+          "title": "Record and repeat",
+          "description": "Record the reading and wait 1-2 minutes before taking another measurement for accuracy"
+        }
+      ],
+      "normalRanges": {
+        "systolic": "Less than 120 mmHg",
+        "diastolic": "Less than 80 mmHg"
+      },
+      "warnings": [
+        "Requires training and practice for accurate readings",
+        "Ensure complete silence during measurement",
+        "Don't inflate cuff too high or leave inflated too long as it's uncomfortable",
+        "Clean stethoscope and cuff between patients"
+      ]
+    }
+  ]
+}

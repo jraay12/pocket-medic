@@ -7,6 +7,7 @@ import { useColorScheme } from 'react-native';
 
 import { Colors } from './constants/Colors';
 import { Navigation } from './navigation';
+import { Background } from '@react-navigation/elements';
 
 SplashScreen.preventAutoHideAsync();
 
@@ -29,7 +30,7 @@ export function App() {
         }
       : {
           ...DefaultTheme,
-          colors: { ...DefaultTheme.colors, primary: Colors[colorScheme ?? 'light'].tint },
+          colors: { ...DefaultTheme.colors, primary: Colors[colorScheme ?? 'light'].tint, background: '#FFFFFF' },
         };
 
   return (
